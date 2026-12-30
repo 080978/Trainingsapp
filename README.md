@@ -1,0 +1,2 @@
+# Trainingsapp
+Erfassen von Trainingseinheiten 
