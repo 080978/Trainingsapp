@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Mein Trainingsplan",
+  "short_name": "Training",
+  "description": "Privates Trainingstagebuch für vier Trainingstage",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef3f5",
+  "theme_color": "#123b4a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
